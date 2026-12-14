@@ -5,6 +5,8 @@
 [![Total Downloads](https://api.pepy.tech/badge/crochet-migration)](https://pepy.tech/projects/crochet-migration)
 [![Monthly Downloads](https://img.shields.io/pypi/dm/crochet-migration)](https://pypistats.org/packages/crochet-migration)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Star me](https://img.shields.io/github/stars/keshavd/crochet?style=social&label=Star%20me)](https://github.com/keshavd/crochet)
+[![Fork me](https://img.shields.io/github/forks/keshavd/crochet?style=social&label=Fork%20me)](https://github.com/keshavd/crochet/fork)
 
 Versioned schema & data migrations for [neomodel](https://github.com/neo4j-contrib/neomodel) Neo4j graphs.
 
