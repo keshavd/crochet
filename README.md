@@ -1,5 +1,11 @@
 # Crochet
 
+[![PyPI](https://img.shields.io/pypi/v/crochet-migration)](https://pypi.org/project/crochet-migration/)
+[![Python](https://img.shields.io/pypi/pyversions/crochet-migration)](https://pypi.org/project/crochet-migration/)
+[![Total Downloads](https://api.pepy.tech/badge/crochet-migration)](https://pepy.tech/projects/crochet-migration)
+[![Monthly Downloads](https://img.shields.io/pypi/dm/crochet-migration)](https://pypistats.org/packages/crochet-migration)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 Versioned schema & data migrations for [neomodel](https://github.com/neo4j-contrib/neomodel) Neo4j graphs.
 
 Crochet is a Git-backed, migration-driven framework that makes neomodel-defined
